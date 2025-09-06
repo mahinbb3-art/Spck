@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>CyberCoin Mining App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#00BFFF">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="CyberCoin">
+    <link rel="apple-touch-icon" href="futuristic_coin.png">
+</head>
+<body>
+    <!-- Mobile App Container -->
+    <div class="app-container">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="status-left">
+                <span class="time" id="current-time">12:34</span>
+            </div>
+            <div class="status-right">
+                <span class="battery">100%</span>
+                <span class="signal">📶</span>
+            </div>
+        </div>
+
+        <!-- App Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <img src="futuristic_coin.png" alt="CyberCoin" class="app-logo">
+                <h1 class="app-title">CyberCoin</h1>
+                <div class="header-balance">
+                    <span class="balance-label">Balance</span>
+                    <span class="balance-amount" id="user-balance">1,247.50</span>
+                    <span class="balance-currency">CC</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="app-main">
+            <!-- Claim Section -->
+            <section class="claim-section">
+                <div class="claim-card">
+                    <div class="claim-icon">
+                        <img src="futuristic_coin.png" alt="Claim" class="claim-coin">
+                    </div>
+                    <h2 class="claim-title">Daily Claim Bonus</h2>
+                    <p class="claim-description">Claim 300 CyberCoins every 17 hours</p>
+                    <div class="claim-timer" id="claim-timer">
+                        <div class="timer-display">
+                            <span class="timer-hours">00</span>:
+                            <span class="timer-minutes">00</span>:
+                            <span class="timer-seconds">00</span>
+                        </div>
+                        <div class="timer-label">Next claim available in</div>
+                    </div>
+                    <button class="claim-button" id="claim-button" disabled>
+                        <span class="claim-text">Claim 300 CC</span>
+                        <span class="claim-amount">+300</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Mining Status -->
+            <section class="mining-status">
+                <div class="status-card">
+                    <div class="status-header">
+                        <h3>Mining Status</h3>
+                        <div class="mining-indicator active">
+                            <span class="indicator-dot"></span>
+                            <span>Active</span>
+                        </div>
+                    </div>
+                    <div class="mining-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Hash Rate</span>
+                            <span class="stat-value">2.4 TH/s</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Earnings/Hour</span>
+                            <span class="stat-value">12.5 CC</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Pool Efficiency</span>
+                            <span class="stat-value">98.7%</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Actions -->
+            <section class="quick-actions">
+                <h3 class="section-title">Quick Actions</h3>
+                <div class="actions-grid">
+                    <button class="action-card">
+                        <div class="action-icon">⚡</div>
+                        <span class="action-label">Boost Mining</span>
+                    </button>
+                    <button class="action-card">
+                        <div class="action-icon">📊</div>
+                        <span class="action-label">Analytics</span>
+                    </button>
+                    <button class="action-card">
+                        <div class="action-icon">💰</div>
+                        <span class="action-label">Withdraw</span>
+                    </button>
+                    <button class="action-card">
+                        <div class="action-icon">⚙️</div>
+                        <span class="action-label">Settings</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Recent Activity -->
+            <section class="recent-activity">
+                <h3 class="section-title">Recent Activity</h3>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-icon mining">⛏️</div>
+                        <div class="activity-content">
+                            <div class="activity-title">Mining Reward</div>
+                            <div class="activity-time">2 minutes ago</div>
+                        </div>
+                        <div class="activity-amount">+12.5 CC</div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon claim">🎁</div>
+                        <div class="activity-content">
+                            <div class="activity-title">Daily Claim</div>
+                            <div class="activity-time">17 hours ago</div>
+                        </div>
+                        <div class="activity-amount">+300 CC</div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon mining">⛏️</div>
+                        <div class="activity-content">
+                            <div class="activity-title">Mining Reward</div>
+                            <div class="activity-time">1 hour ago</div>
+                        </div>
+                        <div class="activity-amount">+25.0 CC</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <button class="nav-item active">
+                <div class="nav-icon">🏠</div>
+                <span class="nav-label">Home</span>
+            </button>
+            <button class="nav-item">
+                <div class="nav-icon">⛏️</div>
+                <span class="nav-label">Mining</span>
+            </button>
+            <button class="nav-item">
+                <div class="nav-icon">📊</div>
+                <span class="nav-label">Stats</span>
+            </button>
+            <button class="nav-item">
+                <div class="nav-icon">👤</div>
+                <span class="nav-label">Profile</span>
+            </button>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
